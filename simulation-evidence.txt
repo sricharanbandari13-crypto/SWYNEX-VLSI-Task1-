@@ -1,0 +1,10 @@
+SWYNEX VLSI Internship - Task 1
+Expected testbench output (reference evidence):
+PASS | Normal input T08 | expected=1 observed=1
+PASS | Missing input A (X) | expected=0 observed=0
+PASS | Constraint: reset is X | expected=0 observed=0
+SUMMARY | 3/3 validation cases passed
+
+Note: This is the expected output from the included Verilog testbench.
+Run the testbench in a Verilog simulator to generate your own observed log.
+Do not present this reference text as an independently captured simulator run.
